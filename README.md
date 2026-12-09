@@ -15,6 +15,7 @@ Unwrap detection · object identification · value tiers · suspect attribution 
 ![Tracking](https://img.shields.io/badge/tracking-Grounding%20DINO-0b1020?style=flat-square)
 ![Night Mode](https://img.shields.io/badge/Night%20Mode-infrared-3fbf6b?style=flat-square)
 ![Pirate Tokens recovered](https://img.shields.io/badge/Pirate%20Tokens%20stolen-5%2F5%20detected-f5c542?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-3d8bff?style=flat-square)
 
 <img src="docs/media/bingle-nvr.gif" alt="Bingle NVR: four night-vision cameras. Grounding DINO tracks each animal and every gift box with IDs and confidence. A black cat in a pirate hat opens a present; the feed freezes, a gold box locks onto the coin labelled Pirate coin · MYTHIC, and the alarm reads PIRATE TOKEN STOLEN." width="100%">
 
@@ -217,6 +218,19 @@ app/public/audits  analysed camera feeds for the NVR demo
 ## Roadmap
 
 Live RTSP streams · ONVIF plug-in for existing NVRs · edge inference on the camera · on-prem appliance · fleet dashboard for retail and logistics.
+
+## License
+
+Bingle Vision is released under the [MIT License](LICENSE).
+
+Third-party components keep their own licenses:
+
+| Component | License |
+|---|---|
+| [VideoMAE-Base, Kinetics-400](https://huggingface.co/MCG-NJU/videomae-base-finetuned-kinetics) weights (downloaded at first run) | CC BY-NC 4.0 |
+| [Grounding DINO tiny](https://huggingface.co/IDEA-Research/grounding-dino-tiny) weights (downloaded at first run) | Apache 2.0 |
+| Bungee and JetBrains Mono fonts (`app/public/brand`) | SIL Open Font License 1.1 |
+| Grok vision | used through the xAI service under its terms |
 
 ---
 
