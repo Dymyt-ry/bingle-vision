@@ -15,6 +15,7 @@ Unwrap detection · object identification · value tiers · suspect attribution 
 ![Tracking](https://img.shields.io/badge/tracking-Grounding%20DINO-0b1020?style=flat-square)
 ![Night Mode](https://img.shields.io/badge/Night%20Mode-infrared-3fbf6b?style=flat-square)
 ![Pirate Tokens recovered](https://img.shields.io/badge/Pirate%20Tokens%20stolen-5%2F5%20detected-f5c542?style=flat-square)
+![Genre](https://img.shields.io/badge/genre-satire-e5484d?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-3d8bff?style=flat-square)
 
 <img src="docs/media/bingle-nvr.gif" alt="Bingle NVR: four night-vision cameras. Grounding DINO tracks each animal and every gift box with IDs and confidence. A black cat in a pirate hat opens a present; the feed freezes, a gold box locks onto the coin labelled Pirate coin · MYTHIC, and the alarm reads PIRATE TOKEN STOLEN." width="100%">
@@ -22,6 +23,9 @@ Unwrap detection · object identification · value tiers · suspect attribution 
 <sub>Bingle NVR, the reference client. Live analysis replayed in sync with nine infrared cameras. <a href="docs/media/bingle-nvr.mp4">MP4</a></sub>
 
 </div>
+
+> [!WARNING]
+> **This is satire.** Bingle Vision is a deadpan parody of enterprise AI surveillance, built in one day at Grok Build Prague (9 December 2026) and pitched with a completely straight face. The use case is a joke. The pipeline is not: every model, endpoint, box and alarm below actually runs. The honest version is in [Behind the deadpan](#behind-the-deadpan).
 
 ---
 
@@ -217,7 +221,41 @@ app/public/audits  analysed camera feeds for the NVR demo
 
 ## Roadmap
 
-Live RTSP streams · ONVIF plug-in for existing NVRs · edge inference on the camera · on-prem appliance · fleet dashboard for retail and logistics.
+Live RTSP streams · ONVIF plug-in for existing NVRs · edge inference on the camera · on-prem appliance · fleet dashboard for retail and logistics · a Pirate Token that stays in its box.
+
+## Behind the deadpan
+
+The pitch never mentioned a limitation, because that was the joke. The fine print:
+
+<details>
+<summary><b>What the numbers actually mean</b></summary>
+
+| Claim | Context |
+|---|---|
+| 5 / 5 Pirate Token thefts detected | Five clips we generated ourselves with Grok Imagine. No negative set, so no false-positive rate. |
+| Night Mode | The action threshold drops from 0.18 to 0.02, tuned on the same clips it is shown on. |
+| Unwrap detection | VideoMAE peaks at 0.70 on real stock footage. On the AI-generated animals it scores around 0.03: above chance for 400 classes, but weak. Grok does most of the work. |
+| Coin tracking 0.62 – 0.88 | Real, and the part that holds up best. |
+| The NVR wall | Replays finished analyses in sync with the video. A full analysis takes about 82 s per 8-second clip, so it is not real time. |
+
+</details>
+
+<details>
+<summary><b>What didn't work</b></summary>
+
+- **X-CLIP zero-shot** as the action model scored 0.92 to 0.93 on clips where nothing was being opened.
+- **YOLO nano** saw "Clothing" and misread the animals, so tracking moved to Grounding DINO.
+- **Grounding DINO** found nothing for `black cat` and everything for `a black cat`.
+- **The vision model's own boxes** drifted off the coin, so the evidence frame uses the tracked box.
+
+</details>
+
+<details>
+<summary><b>What it would take to make it real</b></summary>
+
+A fine-tuned action model trained on real unboxing footage, a negative set (cooking, folding laundry, carrying boxes) with a false-positive rate per camera-hour, a local vision model instead of an API call, and live RTSP ingest. The cascade itself (a cheap model watches everything, the expensive one only wakes up when something happens) transfers directly to parcel tampering, porch theft or self-checkout fraud.
+
+</details>
 
 ## License
 
@@ -234,6 +272,6 @@ Third-party components keep their own licenses:
 
 ---
 
-<sub>Built at Grok Build Prague, 9 December 2026. The NVR feeds are AI-generated infrared test scenes (Grok Imagine), because nobody lets you film strangers’ living rooms at 3 a.m.; every detection, item, tier, suspect and box on screen is real model output. Fonts: Bungee and JetBrains Mono (SIL OFL, see <code>app/public/brand</code>).</sub>
+<sub>Built at Grok Build Prague, 9 December 2026. The NVR feeds are AI-generated infrared test scenes (Grok Imagine), because nobody lets you film strangers’ living rooms at 3 a.m.; every detection, item, tier, suspect and box on screen is real model output. No animals were harmed, and no Pirate Token was recovered. Fonts: Bungee and JetBrains Mono (SIL OFL, see <code>app/public/brand</code>).</sub>
 
 <div align="center"><b>Bingle Vision</b> · Every present is a loot box.</div>
