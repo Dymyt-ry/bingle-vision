@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_ir_goat_pogo",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.096
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0734
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.1461
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.1643
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.1845
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.2178
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.227
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.1887
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.1438
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.1046
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.1892
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0938
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0824
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0709
+    }
+  ],
+  "selection": {
+    "start": 3.0,
+    "end": 5.0
+  },
+  "reveal": {
+    "time": 6.875,
+    "item": "Candle",
+    "rarity": "COMMON",
+    "roast": "A plain white candle whose entire personality is unscented and quietly proud of it.",
+    "box": {
+      "x": 0.45,
+      "y": 0.5,
+      "width": 0.09,
+      "height": 0.21
+    },
+    "suspect": "Goat in a Santa hat"
+  }
+}

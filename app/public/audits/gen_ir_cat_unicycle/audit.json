@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_ir_cat_unicycle",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0141
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0129
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.0127
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0191
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.0349
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.0626
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.1045
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.056
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.0288
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0266
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0248
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0267
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0347
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0491
+    }
+  ],
+  "selection": {
+    "start": 3.0,
+    "end": 5.0
+  },
+  "reveal": {
+    "time": 7.75,
+    "item": "Christmas stocking",
+    "rarity": "COMMON",
+    "roast": "Festive, striped, and still just a sock with seasonal ambitions.",
+    "box": {
+      "x": 0.37,
+      "y": 0.48,
+      "width": 0.18,
+      "height": 0.35
+    },
+    "suspect": "Black cat"
+  }
+}

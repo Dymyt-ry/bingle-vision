@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_ir_capybara_skate",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0024
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0031
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.0054
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0085
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.0121
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.0157
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.0212
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.026
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.0375
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0325
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0347
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0229
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0209
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0246
+    }
+  ],
+  "selection": {
+    "start": 4.0,
+    "end": 6.0
+  },
+  "reveal": {
+    "time": 6.5,
+    "item": "Glitter sneakers",
+    "rarity": "UNCOMMON",
+    "roast": "These sneakers sparkle so hard the wrapping paper filed a glare complaint.",
+    "box": {
+      "x": 0.46,
+      "y": 0.55,
+      "width": 0.34,
+      "height": 0.21
+    },
+    "suspect": "Capybara on a skateboard"
+  }
+}

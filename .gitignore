@@ -1,0 +1,75 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+ml/.env
+ml/.certs/
+
+# Agent / editor tooling and personal notes (never published)
+.ai/
+.claude/
+.claude-flow/
+.ruflo/
+.swarm/
+.mcp.json*
+CLAUDE.md
+PROJECT.md
+HACKATHON.md
+MVP.md
+PITCH.md
+PITCH_DECK.md
+ARCHITECTURE.md
+ARCHITECTURE.pdf
+BRAND.md
+DESIGN.md
+DEMO_VIDEO.md
+founder/
+ruvector.db
+.DS_Store
+*.log
+
+# Build output and dependencies
+node_modules/
+app/dist/
+__pycache__/
+ml/.venv/
+
+# Runtime data (uploads, analyses, photo scans)
+ml/.bingle-jobs/
+ml/.bingle-scans/
+
+# Models, raw inputs and experiments
+ml/models/
+ml/clips/
+ml/frames/
+ml/probe.py
+ml/detect_test.py
+ml/render_preview.py
+
+# Third-party media: Fortnite-style banner, Mixkit stock clips, older experiments
+app/public/fx/
+app/public/audits/*/
+!app/public/audits/gen_raccoon_heist/
+!app/public/audits/gen_ir_goat_pogo/
+!app/public/audits/gen_ir_trex_hoverboard/
+!app/public/audits/gen_ir_cat_unicycle/
+!app/public/audits/gen_pirate_cat_token/
+!app/public/audits/gen_ir_capybara_skate/
+!app/public/audits/gen_ir_monkey_token/
+!app/public/audits/gen_ir_penguin_skates/
+!app/public/audits/gen_bear_drums_token/
+app/public/audits/*/.audit-stage-*/
+app/public/audits/index.json
+
+# Pitch, video and old launch-film workspaces (separate deliverables)
+/pitch/
+/video/
+/docs/film.*
+/scripts/
+/package.json
+/package-lock.json
+
+# Brand: only the mark is used by the README and the apps
+/brand/*
+!/brand/logo-mark.svg
+/tmp/

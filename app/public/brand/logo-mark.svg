@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Bingle Jells">
+  <defs><clipPath id="bj-body"><path d="M32 11C21 11 16 19.5 16 30v9l-6 8h44l-6-8v-9c0-10.5-5-19-16-19z"/></clipPath></defs>
+  <circle cx="32" cy="8" r="3.5" fill="none" stroke="#F5C542" stroke-width="3"/>
+  <path d="M32 11C21 11 16 19.5 16 30v9l-6 8h44l-6-8v-9c0-10.5-5-19-16-19z" fill="#F5C542"/>
+  <g clip-path="url(#bj-body)">
+    <path d="M10 31h44" stroke="#0B1020" stroke-width="2.5"/>
+    <rect x="29" y="0" width="6" height="64" fill="#E5243B"/>
+  </g>
+  <circle cx="32" cy="53.5" r="7" fill="#0B1020" stroke="#F5C542" stroke-width="2.5"/>
+  <circle cx="32" cy="53.5" r="3" fill="#E5243B"/>
+</svg>

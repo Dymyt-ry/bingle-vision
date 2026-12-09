@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#0B1020">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" href="%BASE_URL%brand/logo-mark.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="%BASE_URL%brand/logo-mark.svg">
+    <title>Bingle · Gift Scanner</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <button type="button" class="brand" id="home" aria-label="Bingle scanner">
+          <img src="%BASE_URL%brand/logo-mark.svg" alt="" width="28" height="28">
+          <span>BINGLE</span>
+        </button>
+        <button type="button" class="pill" id="open-collection">
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="4" y="3" width="13" height="18" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 6v15H8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+          <span>Loot</span>
+          <b id="collection-count">0</b>
+        </button>
+      </header>
+
+      <!-- SCANNER -->
+      <main class="screen scanner" id="screen-scan">
+        <div class="headline">
+          <h1 id="scan-title">Scan your gift</h1>
+          <p id="scan-sub">Point the camera at what you just unwrapped.</p>
+        </div>
+
+        <div class="viewfinder" id="viewfinder">
+          <video id="camera" playsinline muted autoplay aria-label="Camera preview"></video>
+          <img id="still" alt="" hidden>
+          <div class="vf-fallback" id="vf-fallback" hidden>
+            <img src="%BASE_URL%brand/logo-mark.svg" alt="" width="56" height="56">
+            <p id="vf-fallback-text">Camera preview is off.</p>
+          </div>
+          <div class="vf-grid" aria-hidden="true"></div>
+          <div class="vf-sweep" aria-hidden="true"></div>
+          <div class="vf-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <p class="vf-rec" aria-hidden="true"><i></i>REC <span id="vf-clock">00:00:00</span></p>
+          <p class="vf-status" id="vf-status" role="status"></p>
+        </div>
+
+        <div class="shutter-row">
+          <label class="round-btn" aria-label="Choose a photo or video from your library">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 16 5-5 4 4 3-3 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="16" cy="9" r="1.6" fill="currentColor"/></svg>
+            <input type="file" id="pick-file" class="visually-hidden" accept="image/*,video/*">
+          </label>
+          <button type="button" class="shutter" id="shutter" aria-label="Scan gift"><span></span></button>
+          <button type="button" class="round-btn" id="flip" aria-label="Switch camera">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M20 4v4h-4M4 20v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <input type="file" id="capture-file" class="visually-hidden" accept="image/*" capture="environment" tabindex="-1" aria-hidden="true">
+        </div>
+        <p class="error" id="scan-error" role="alert" hidden></p>
+      </main>
+
+      <!-- RESULT -->
+      <main class="screen result" id="screen-result" hidden>
+        <p class="drop-banner" id="drop-banner">Loot dropped</p>
+        <div class="card-stage" id="card-stage"></div>
+        <div class="result-actions">
+          <button type="button" class="btn primary" id="share">Share card</button>
+          <button type="button" class="btn" id="save">Save image</button>
+        </div>
+        <button type="button" class="btn ghost wide" id="scan-again">Scan another gift</button>
+      </main>
+
+      <!-- COLLECTION -->
+      <main class="screen collection" id="screen-collection" hidden>
+        <div class="headline">
+          <h1>Your loot</h1>
+          <p>Every gift you scanned, rated like the loot box it is.</p>
+        </div>
+
+        <section class="verdict" id="verdict" data-state="empty" aria-label="Compliance verdict">
+          <p class="verdict-label">EU Loot Box Directive</p>
+          <p class="verdict-value" id="verdict-value">Pending</p>
+          <p class="verdict-note" id="verdict-note"></p>
+        </section>
+
+        <div class="rate-strip" id="rate-strip" aria-hidden="true"></div>
+        <ul class="rate-legend" id="rate-legend"></ul>
+
+        <ul class="card-grid" id="card-grid"></ul>
+        <p class="empty" id="collection-empty">No loot yet. Scan your first present.</p>
+      </main>
+    </div>
+
+    <template id="card-template">
+      <article class="loot-card">
+        <div class="lc-shine" aria-hidden="true"></div>
+        <header class="lc-head">
+          <span class="lc-brand">BINGLE</span>
+          <span class="lc-serial"></span>
+        </header>
+        <div class="lc-photo">
+          <img alt="">
+          <div class="lc-target" hidden><span class="lc-chip">Target locked</span><i></i><i></i><i></i><i></i></div>
+        </div>
+        <div class="lc-tier">
+          <p class="lc-rarity"></p>
+          <p class="lc-odds"><span>Drop rate</span><b></b></p>
+        </div>
+        <h2 class="lc-item"></h2>
+        <p class="lc-roast"></p>
+        <footer class="lc-foot">
+          <span class="lc-date"></span>
+          <span class="lc-source"></span>
+        </footer>
+      </article>
+    </template>
+
+    <script type="module" src="/src/scan.ts"></script>
+  </body>
+</html>

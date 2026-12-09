@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_pirate_cat_token",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0044
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.008
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.018
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0166
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.02
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.034
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.0257
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.0111
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.0112
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0111
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0185
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0165
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0212
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0247
+    }
+  ],
+  "selection": {
+    "start": 2.5,
+    "end": 4.5
+  },
+  "reveal": {
+    "time": 5.75,
+    "item": "Pirate coin",
+    "rarity": "MYTHIC",
+    "roast": "Already retired and still worth more than the wrapping paper.",
+    "box": {
+      "x": 0.46,
+      "y": 0.47,
+      "width": 0.11,
+      "height": 0.12
+    },
+    "suspect": "Black cat in a pirate hat"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_ir_penguin_skates",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0077
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0085
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.0062
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0049
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.007
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.0201
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.0256
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.0598
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.0349
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0113
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0113
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0034
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0046
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0047
+    }
+  ],
+  "selection": {
+    "start": 3.5,
+    "end": 5.5
+  },
+  "reveal": {
+    "time": 4.875,
+    "item": "Rubber duck",
+    "rarity": "COMMON",
+    "roast": "Peak bath time, zero job history.",
+    "box": {
+      "x": 0.48,
+      "y": 0.36,
+      "width": 0.15,
+      "height": 0.14
+    },
+    "suspect": "Penguin on roller skates"
+  }
+}

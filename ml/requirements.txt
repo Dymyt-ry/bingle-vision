@@ -1,0 +1,7 @@
+av==19.0.2
+fastapi==0.166.0
+numpy==2.5.5
+pillow==13.0.0
+torch==2.15.0
+transformers==5.27.0
+uvicorn==0.56.0

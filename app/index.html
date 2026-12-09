@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11171C">
+    <link rel="icon" href="%BASE_URL%brand/logo-mark.svg" type="image/svg+xml">
+    <title>Bingle Surveillance System</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="menubar">
+        <nav class="menu" aria-label="Menu">
+          <span>File</span><span>Edit</span><span>View</span><span>Cameras</span><span>Check Log</span><span>Settings</span><a href="/docs" target="_blank" rel="noopener">API</a><span>Help</span>
+        </nav>
+        <p class="app-title"><img src="%BASE_URL%brand/logo-mark.svg" alt="" width="14" height="14"> Bingle Surveillance System</p>
+        <p class="account">Account: Loss Prevention</p>
+      </header>
+
+      <aside class="sidebar">
+        <section class="pane">
+          <h2 class="pane-title">Camera list</h2>
+          <ul class="tree" id="camera-list"></ul>
+        </section>
+        <section class="pane pane-grow">
+          <h2 class="pane-title">Live events</h2>
+          <ol class="events" id="events" aria-live="polite"></ol>
+        </section>
+        <section class="pane">
+          <h2 class="pane-title">Detection engine</h2>
+          <dl class="kv">
+            <div><dt>Action model</dt><dd>VideoMAE-B · K400</dd></div>
+            <div><dt>Watched class</dt><dd>opening present</dd></div>
+            <div><dt>Loot model</dt><dd>Grok vision</dd></div>
+            <div><dt>Night threshold</dt><dd>0.02</dd></div>
+            <div><dt>Status</dt><dd class="ok">Running</dd></div>
+          </dl>
+        </section>
+      </aside>
+
+      <main class="viewer">
+        <header class="viewer-bar">
+          <span>Camera view · Residence 01</span>
+          <span class="layout">Layout 2×2 · Sequence mode · 9 cameras</span>
+        </header>
+        <div class="wall" id="wall" aria-label="Camera wall"></div>
+      </main>
+
+      <section class="bottom">
+        <div class="panel">
+          <h2 class="pane-title">Unwrap activity · all cameras</h2>
+          <canvas id="graph" width="900" height="120" aria-label="Unwrap activity graph"></canvas>
+        </div>
+        <div class="panel">
+          <h2 class="pane-title">Session</h2>
+          <dl class="kv">
+            <div><dt>Streams</dt><dd id="s-streams">0</dd></div>
+            <div><dt>Incidents</dt><dd id="s-incidents">0</dd></div>
+            <div><dt>Gifts identified</dt><dd id="s-gifts">0</dd></div>
+            <div><dt>Pirate Tokens stolen</dt><dd id="s-stolen" class="alarm-text">0</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <footer class="statusbar">
+        <span class="rec"><i></i>REC</span>
+        <span id="session">Session: 03:00:00 GMT+1</span>
+        <button type="button" class="audio" id="audio" aria-pressed="false">Audio: off</button>
+      </footer>
+    </div>
+
+    <template id="tile-template">
+      <section class="tile">
+        <header class="tile-bar">
+          <span class="tile-name"></span>
+          <span class="tile-live">LIVE</span>
+        </header>
+        <div class="feed">
+          <video muted playsinline preload="auto"></video>
+          <video class="token-fx" playsinline preload="auto" hidden aria-hidden="true"></video>
+          <div class="tracks" aria-hidden="true"></div>
+          <div class="det-box" hidden><span class="det-tag"><b></b><em></em></span></div>
+          <p class="feed-time"></p>
+          <p class="feed-state"></p>
+          <div class="theft" hidden>
+            <p class="theft-title">Pirate Token stolen</p>
+            <p class="theft-meta"></p>
+          </div>
+        </div>
+        <footer class="tile-foot">
+          <span>Unwrap</span>
+          <span class="act-bar"><i></i></span>
+          <span class="act-value">0.00</span>
+        </footer>
+      </section>
+    </template>
+
+    <script type="module" src="/src/nvr.ts"></script>
+  </body>
+</html>

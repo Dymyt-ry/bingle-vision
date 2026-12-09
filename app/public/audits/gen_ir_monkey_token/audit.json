@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_ir_monkey_token",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0023
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0016
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.0029
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0038
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.0034
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.0029
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.0041
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.0043
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.003
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0032
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0028
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.0035
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.0033
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0031
+    }
+  ],
+  "selection": {
+    "start": 3.5,
+    "end": 5.5
+  },
+  "reveal": {
+    "time": 5.5,
+    "item": "Pirate coin",
+    "rarity": "MYTHIC",
+    "roast": "A skull coin with no map, no parrot, and absolutely no spending power.",
+    "box": {
+      "x": 0.43,
+      "y": 0.36,
+      "width": 0.16,
+      "height": 0.2
+    },
+    "suspect": "Monkey in a wheelchair"
+  }
+}

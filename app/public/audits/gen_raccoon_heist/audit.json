@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "clipId": "gen_raccoon_heist",
+  "duration": 8.042,
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "score": 0.0345
+    },
+    {
+      "start": 0.5,
+      "end": 2.5,
+      "score": 0.0336
+    },
+    {
+      "start": 1.0,
+      "end": 3.0,
+      "score": 0.0542
+    },
+    {
+      "start": 1.5,
+      "end": 3.5,
+      "score": 0.0321
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "score": 0.0304
+    },
+    {
+      "start": 2.5,
+      "end": 4.5,
+      "score": 0.0474
+    },
+    {
+      "start": 3.0,
+      "end": 5.0,
+      "score": 0.0247
+    },
+    {
+      "start": 3.5,
+      "end": 5.5,
+      "score": 0.0284
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "score": 0.0265
+    },
+    {
+      "start": 4.5,
+      "end": 6.5,
+      "score": 0.0386
+    },
+    {
+      "start": 5.0,
+      "end": 7.0,
+      "score": 0.0697
+    },
+    {
+      "start": 5.5,
+      "end": 7.5,
+      "score": 0.1012
+    },
+    {
+      "start": 6.0,
+      "end": 8.0,
+      "score": 0.138
+    },
+    {
+      "start": 6.042,
+      "end": 8.042,
+      "score": 0.0929
+    }
+  ],
+  "selection": {
+    "start": 6.0,
+    "end": 8.0
+  },
+  "reveal": {
+    "time": 7.375,
+    "item": "Headphones",
+    "rarity": "UNCOMMON",
+    "roast": "Over-ear headphones that already look exhausted by Christmas carols.",
+    "box": {
+      "x": 0.43,
+      "y": 0.69,
+      "width": 0.16,
+      "height": 0.12
+    },
+    "suspect": "Raccoon holding gift wrap"
+  }
+}
